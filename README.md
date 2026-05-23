@@ -1,142 +1,15 @@
-char data = 0;
+# HOME AUTOMATION WITH BLUETOOTH 
 
+**COMPANY**:CODTECH IT SOLUTIONS 
 
+**NAME**: Kota Madhan kumar reddy
 
-// Relay pins
+**INTERN ID**: CTIS8599
 
-int relay1 = 2;
+**DOMAIN**: Embedded Systems
 
-int relay2 = 3;
+**BATCH DURATION**: 19 April 2026 - 14 June 2026
 
-int relay3 = 4;
+**MENTOR NAME**: Neela Santhosh Kumar
 
-int relay4 = 5;
-
-
-
-void setup()
-
-{
-
-  Serial.begin(9600);
-
-
-
-  pinMode(relay1, OUTPUT);
-
-  pinMode(relay2, OUTPUT);
-
-  pinMode(relay3, OUTPUT);
-
-  pinMode(relay4, OUTPUT);
-
-
-
-  // Relays OFF initially
-
-  digitalWrite(relay1, HIGH);
-
-  digitalWrite(relay2, HIGH);
-
-  digitalWrite(relay3, HIGH);
-
-  digitalWrite(relay4, HIGH);
-
-}
-
-
-
-void loop()
-
-{
-
-  if (Serial.available() > 0)
-
-  {
-
-    data = Serial.read();
-
-
-
-    // Device 1
-
-    if (data == 'A')
-
-    {
-
-      digitalWrite(relay1, LOW);   // ON
-
-    }
-
-    else if (data == 'a')
-
-    {
-
-      digitalWrite(relay1, HIGH);  // OFF
-
-    }
-
-
-
-    // Device 2
-
-    if (data == 'B')
-
-    {
-
-      digitalWrite(relay2, LOW);
-
-    }
-
-    else if (data == 'b')
-
-    {
-
-      digitalWrite(relay2, HIGH);
-
-    }
-
-
-
-    // Device 3
-
-    if (data == 'C')
-
-    {
-
-      digitalWrite(relay3, LOW);
-
-    }
-
-    else if (data == 'c')
-
-    {
-
-      digitalWrite(relay3, HIGH);
-
-    }
-
-
-
-    // Device 4
-
-    if (data == 'D')
-
-    {
-
-      digitalWrite(relay4, LOW);
-
-    }
-
-    else if (data == 'd')
-
-    {
-
-      digitalWrite(relay4, HIGH);
-
-    }
-
-  }
-
-}
-
+**ENTER DESCRIPTION OF TASK PERFORMANED NOT LESS THAN 500 WORDS
